@@ -1,0 +1,94 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    font-family: "微软雅黑";
+    font-size: 14px;
+}
+
+ul, li {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#module {
+    margin: 10px;
+    width: 350px;
+    height: 360px;
+    border: 1px solid #ccc;
+    box-shadow: 3px 3px 2px #CCCCCC;
+    padding: 0 10px;
+}
+
+    #module p {
+        margin: 0;
+        padding: 5px;
+    }
+
+    #module .module-top span {
+        float: right;
+    }
+
+    #module .module-top button {
+        float: right;
+    }
+
+    #module .module-top {
+        border-bottom: 1px solid #ccc;
+    }
+
+    #module .module-mid {
+        border-bottom: 1px solid #ccc;
+        height: 250px;
+    }
+
+        #module .module-mid ul {
+            overflow: hidden;
+            padding-left: 6px;
+            padding-top: 8px;
+        }
+
+            #module .module-mid ul li {
+                float: left !important;
+                width: 170px !important;
+                font-size: 12px !important;
+                line-height: 30px !important;
+                color: #829ab1 !important;
+                white-space: nowrap;
+            }
+
+.module-mid ul li span {
+    color: #000 !important;
+    padding-left: 15px !important;
+}
+
+#module .module-btm span {
+    float: right;
+}
+
+#module .module-btm li {
+    float: left;
+    width: 20%;
+    text-align: center;
+    font-size: 12px;
+    padding: 5px 0;
+}
+
+    #module .module-btm li img {
+        width: 26px;
+        height: 26px;
+    }
+
+#module .module-btm ul {
+    overflow: hidden;
+    background: aliceblue;
+}
+
+.module-btm li p {
+    line-height: 12px;
+}
+
+#box {
+    display: flex;
+    flex-wrap: wrap;
+}

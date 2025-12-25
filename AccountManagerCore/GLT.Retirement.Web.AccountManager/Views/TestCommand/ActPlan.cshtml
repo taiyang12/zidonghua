@@ -1,0 +1,73 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+
+
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>基本信息</legend>
+            <form class="layui-form" lay-filter="CheckInfo">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划编码:</label>
+                        <div class="layui-input-block">
+                            <label id="Code" style="width:180px"  class="layui-form-label">@ViewBag.Code</label>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">计划名称:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="Name" id="Name" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">机器:</label>
+                        <div class="layui-input-block">
+                            <label id="MachineName" style="width:180px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">型号:</label>
+                        <div class="layui-input-block">
+                            <label id="SeriesNo" style="width:180px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            <script type="text/html" id="bar">
+                <a class="layui-btn layui-btn-xs" lay-event="add">选择</a>
+            </script>
+            <table class="layui-hide" id="CommandTable" lay-filter="CommandTableFilter"></table>
+        </fieldset>
+
+
+        <fieldset class="table-search-fieldset">
+            <legend>已选指令</legend>
+            <script type="text/html" id="barDel">
+                <a class="layui-btn layui-btn-xs" lay-event="Del">删除</a>
+            </script>
+            <table class="layui-hide" id="OwnerTable" lay-filter="OwnerTableFilter"></table>
+        </fieldset>
+        <div class="layui-form-item" style="text-align:center">
+        </div>
+        <fieldset class="table-search-fieldset">
+            <form class="layui-form" lay-filter="CheckInfo">
+                <div class="layui-form-item">
+                    <div class="layui-form-item" style="text-align:center">
+                        <div class="layui-inline">
+                            <div class="layui-input-block">
+                                <button class="layui-btn layui-btn-radius" lay-submit id="saveBtn" lay-filter="saveBtn">保存</button>
+                                <button class="layui-btn layui-btn-radius" id="closeBtn" lay-filter="closeBtn">关闭</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+<script src="~/PageJS/Commands/ActPlan.js" asp-append-version="true"></script>

@@ -1,0 +1,92 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<style>
+
+    .layui-iconpicker-body.layui-iconpicker-body-page .hide {
+        display: none;
+    }
+
+    .layui-input-block {
+        margin-right: 5%;
+    }
+</style>
+<div class="layuimini-container">
+    <div class="layuimini-main">
+
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <div style="margin: 10px 10px 10px 10px">
+                <form class="layui-form layui-form-pane" action="">
+                    <div class="layui-form-item">
+                        <div class="layui-inline">
+                            <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 刷新</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </fieldset>
+        
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbar)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.tools)
+        </script>
+        <table class="layui-hide" id="DeptTable" lay-filter="DeptTableFilter"></table>
+    </div>
+
+    <div id="DeptForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <div class="layui-form-item">
+                <label class="layui-form-label required">部门名称:</label>
+                <div class="layui-input-block">
+                    <input type="text" name="DeptName" lay-verify="required" placeholder="请输入名称" class="layui-input" id="DeptName">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label required">部门编码:</label>
+                <div class="layui-input-block">
+                    <input type="text" name="DeptCode" lay-verify="required" placeholder="请输入编码" class="layui-input" id="DeptCode">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label">上级部门:</label>
+                <div class="layui-input-block">
+                    <div id="DeptList" class="xm-select" style="width: 180px;"></div>
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label">部门描述:</label>
+                <div class="layui-input-block">
+                    <input type="text" name="DeptRemark" placeholder="请输入描述" class="layui-input" id="DeptRemark">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label">部门位置:</label>
+                <div class="layui-input-block">
+                    <input type="text" name="DeptHost"  placeholder="请输入位置" class="layui-input" id="DeptHost">
+                </div>
+            </div>
+        </div>
+        @*<div class="layui-form-item">
+            <div class="layui-input-block">
+                <style>
+                    .form-footer {
+                        position: fixed;
+                        bottom: 20%;
+                        left: 0;
+                        width: 100%;
+                        padding: 10px;
+                        text-align: center;
+                        box-sizing: border-box;
+                    }
+                </style>
+                <div class="form-footer">
+                    <Button class="layui-btn" lay-submit="" lay-filter="ItemSub">立即提交</Button>
+                </div>
+            </div>
+        </div>*@
+    </div>
+</div>
+<script src="~/PageJS/SysManage/SysDept.js" asp-append-version="true"> </script>

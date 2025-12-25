@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "新建配置文件",
+    "Projects": [
+      {
+        "Path": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TestProPrint\\TestProPrint.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

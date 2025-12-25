@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\js\lay-module\iconPickerFa\**" />
+    <Content Remove="wwwroot\js\lay-module\iconPickerFa\**" />
+    <EmbeddedResource Remove="wwwroot\js\lay-module\iconPickerFa\**" />
+    <None Remove="wwwroot\js\lay-module\iconPickerFa\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\favicon.ico" />
+    <Content Remove="wwwroot\PageJS\SysManage\example.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\js\lay-module\iconPicker\iconPickerFa.js" />
+    <None Include="wwwroot\js\lay-module\inputAttr\theme.css.map" />
+    <None Include="wwwroot\js\lay-module\inputAttr\theme.less" />
+    <None Include="wwwroot\js\lay-module\inputAttr\index.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="dotless" Version="1.6.7" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.13" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="6.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GLT.Retirement.Common\Test.Retirement.Common.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Extensions\Test.Retirement.Extensions.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Logger.LocalFile\Test.Retirement.Logger.LocalFile.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Model\Test.Retirement.Model.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Repository\Test.Retirement.Repository.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Services\Test.Retirement.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="wwwroot\lib\font-awesome-4.7.0\less\variables.less">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\TemplatesOut\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,20 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <input type="hidden" id="Sync" name="Sync" value="@ViewBag.Sync" />
+        <fieldset class="table-search-fieldset">
+            <legend>选择文件</legend>
+            <div class="layui-upload-drag" style="display: block;" id="ID-upload-demo-drag">
+                <i class="layui-icon layui-icon-upload"></i>
+                <div>点击上传，或将文件拖拽到此处</div>
+                <div class="layui-hide" id="ID-upload-demo-preview">
+                    <hr> <img src="" alt="上传成功后渲染" style="max-width: 100%">
+                </div>
+            </div>
+        </fieldset>
+    </div>
+</div>
+<div></div>
+<script src="~/PageJS/SysManage/UpLoad.js" asp-append-version="true"></script>

@@ -1,0 +1,66 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+
+
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>基本信息</legend>
+            <form class="layui-form" lay-filter="CheckInfo">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划编码:</label>
+                        <div class="layui-input-block">
+                            <label id="Code" style="width:230px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">计划名称:</label>
+                        <div class="layui-input-block">
+                            <label id="Name" style="width:230px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">机器:</label>
+                        <div class="layui-input-block">
+                            <label id="MachineName" style="width:230px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">型号:</label>
+                        <div class="layui-input-block">
+                            <label id="SeriesNo" style="width:230px" class="layui-form-label"></label>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            <table class="layui-hide" id="CommandTable" lay-filter="CommandTableFilter"></table>
+        </fieldset>
+
+
+        <fieldset class="table-search-fieldset">
+            <legend>已分配用户</legend>
+            <table class="layui-hide" id="OwnerTable" lay-filter="OwnerTableFilter"></table>
+        </fieldset>
+        <div class="layui-form-item" style="text-align:center">
+        </div>
+        <fieldset class="table-search-fieldset">
+            <form class="layui-form" lay-filter="CheckInfo">
+                <div class="layui-form-item">
+                    <div class="layui-form-item" style="text-align:center">
+                        <div class="layui-inline">
+                            <div class="layui-input-block">
+                                <button class="layui-btn layui-btn-radius" id="closeBtn" lay-filter="closeBtn">关闭</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+<script src="~/PageJS/TestPlan/Look.js" asp-append-version="true"></script>

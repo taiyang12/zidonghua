@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NPOI" Version="2.7.4" />
+    <PackageReference Include="Rougamo.Fody" Version="1.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GLT.Retirement.Common\Test.Retirement.Common.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Extensions\Test.Retirement.Extensions.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Extensions\Test.Retirement.Extensions.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IRepository\Test.Retirement.IRepository.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IRepository\Test.Retirement.IRepository.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Model\Test.Retirement.Model.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Basic\" />
+    <Folder Include="Uniapp\" />
+  </ItemGroup>
+
+</Project>

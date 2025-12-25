@@ -1,0 +1,119 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+
+
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <form class="layui-form" lay-filter="CheckInfo">
+        <fieldset class="table-search-fieldset">
+            <legend>命令信息</legend>
+            <div class="layui-form-item">
+                <div class="layui-inline">
+                    <label class="layui-form-label required">指令名称:</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="Name" lay-verify="required" id="Name" class="layui-input">
+                    </div>
+                </div>
+                <div class="layui-inline">
+                    <label class="layui-form-label required">指令排序:</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="Sort" id="Sort" lay-verify="required" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset class="table-search-fieldset">
+            <legend>指令步骤</legend>
+   
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">指令:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="CmdName" id="CmdName" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">指令类型:</label>
+                        <div class="layui-input-block">
+                            <select id="CommandType" lay-verify="required" lay-filter="CommandType"
+                                    name="CommandType">
+                                <option data-idx="1" value="1" selected>提示型</option>
+                                <option data-idx="2" value="2">指令型</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">指令内容:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="ActName" id="ActName" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+@* 
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">指令序号:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="ActSort" id="ActSort" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div> *@
+                    <div class="layui-inline">
+                        <label class="layui-form-label">校验位:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="CheckBit" id="CheckBit"  autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">校验值:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="CheckValue" id="CheckValue"  autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">上传附件:</label>
+                        <div class="layui-input-block">
+                            <button type="button" class="layui-btn" id="file_btn_pinggu">
+                                <i class="layui-icon">&#xe67c;</i>上传图片
+                            </button>
+                            <div class="layui-upload-list" id="file_list_pinggu"> </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <button class="layui-btn layui-btn-radius" lay-submit id="addRow" lay-filter="addRow">添加命令</button>
+                    <button type="button" class="layui-btn layui-btn-radius layui-btn-danger" id="deleteRow">删除命令</button>
+                </div>
+  
+
+        </fieldset>
+        </form>
+        <fieldset class="table-search-fieldset">
+            <legend>暂存指令</legend>
+            <script type="text/html" id="toolbar">
+                <button class="layui-btn layui-btn-sm layui-btn-radius" id="Act" lay-event="Act">其他命令</button>
+            </script>
+            <input type="hidden" id="CmdData" name="CmdData" />
+            <table class="layui-hide" id="OwnerTable" lay-filter="OwnerTableFilter"></table>
+        </fieldset>
+        <div class="layui-form-item" style="text-align:center">
+        </div>
+        <fieldset class="table-search-fieldset">
+            <form class="layui-form" lay-filter="CheckInfo">
+                <div class="layui-form-item">
+                    <div class="layui-form-item" style="text-align:center">
+                        <div class="layui-inline">
+                            <div class="layui-input-block">
+                                <button class="layui-btn layui-btn-radius" lay-submit id="saveBtn" lay-filter="saveBtn">保存</button>
+                                <button class="layui-btn layui-btn-radius" id="closeBtn" lay-filter="closeBtn">关闭</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+<script src="~/PageJS/Commands/OtherCmd.js" asp-append-version="true"></script>

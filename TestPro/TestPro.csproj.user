@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>D:\JuCun\Tes\testpro\AccountManger\TestPro\Properties\PublishProfiles\ClickOnceProfile1.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Common\TestPlanButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Dialog\ImgMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialog\WorkNoDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

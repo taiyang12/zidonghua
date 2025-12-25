@@ -1,0 +1,264 @@
+﻿﻿@{
+Layout = "~/Views/Shared/_Index.cshtml";
+}
+
+<style>
+    #upload-container, #upload-list {
+        width: 500px;
+        margin: 0 auto;
+    }
+
+    #upload-container {
+        cursor: pointer;
+        border-radius: 15px;
+        background: #EEEFFF;
+        height: 200px;
+    }
+
+    #upload-list {
+        height: 200px;
+        border: 1px solid #EEE;
+        border-radius: 5px;
+        margin-top: 10px;
+        padding: 10px 20px;
+    }
+
+    #upload-container > span {
+        widows: 100%;
+        text-align: center;
+        color: gray;
+        display: block;
+        padding-top: 15%;
+    }
+
+    .upload-item {
+        margin-top: 5px;
+        padding-bottom: 5px;
+        border-bottom: 1px dashed gray;
+    }
+
+    .percentage {
+        height: 5px;
+        background: green;
+    }
+
+    .btn-delete, .btn-retry {
+        cursor: pointer;
+        color: gray;
+    }
+
+        .btn-delete:hover {
+            color: orange;
+        }
+
+        .btn-retry:hover {
+            color: green;
+        }
+
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .upBox {
+        /*text-align: center;*/
+        width: 500px;
+        padding: 20px;
+        /*border: 1px solid #666;
+                    margin: auto;
+                    margin-top: 50px;*/
+        margin-bottom: 20px;
+        position: relative;
+        border-radius: 10px;
+    }
+    /*#inputBox{
+                    width: 100%;
+                    height: 40px;
+                    border: 1px solid cornflowerblue;
+                    color: cornflowerblue;
+                    border-radius: 20px;
+                    position: relative;
+                    text-align: center;
+                    line-height: 40px;
+                    overflow: hidden;
+                    font-size: 16px;
+                }*/
+    .inputBox input {
+        width: 114%;
+        height: 40px;
+        opacity: 0;
+        cursor: pointer;
+        position: absolute;
+        top: 0;
+        left: -14%;
+    }
+
+    .imgBox {
+        text-align: left;
+    }
+
+    .imgContainer {
+        display: inline-block;
+        /*width: 32%;*/
+        height: 150px;
+        margin-left: 1%;
+        border: 1px solid #666666;
+        position: relative;
+        margin-top: 30px;
+        box-sizing: border-box;
+    }
+
+        .imgContainer img {
+            /*width: 100%;*/
+            height: 150px;
+            cursor: pointer;
+        }
+
+        .imgContainer p {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 30px;
+            background: black;
+            text-align: center;
+            line-height: 30px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            display: none;
+        }
+
+        .imgContainer:hover p {
+            display: block;
+        }
+    /*#btn{
+                    outline: none;
+                    width: 100px;
+                    height: 30px;
+                    background: cornflowerblue;
+                    border: 1px solid cornflowerblue;
+                    color: white;
+                    cursor: pointer;
+                    margin-top: 30px;
+                    border-radius: 5px;
+                }*/
+</style>
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">版本号</label>
+                        <div class="layui-input-inline">
+                            <input type="text" id="Version" name="Version" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">版本号</label>
+                        <div class="layui-input-inline">
+                            <input type="text" id="Description" name="Description" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">发布日期:</label>
+                        <div class="layui-inline" id="DateSea">
+                            <div class="layui-input-inline">
+                                <input type="text" autocomplete="off" id="TimeFrom" class="layui-input" placeholder="开始日期">
+                            </div>
+                            <div class="layui-form-mid">-</div>
+                            <div class="layui-input-inline">
+                                <input type="text" autocomplete="off" id="TimeTo" class="layui-input" placeholder="结束日期">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <button class="layui-btn layui-btn-radius" lay-submit lay-filter="reset" id="reset" authorize="true" lay-event="reset">
+                            <i class="layui-icon layui-icon-refresh"></i> 重置
+                        </button>
+                        <button type="submit" class="layui-btn layui-btn-radius" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbar)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.tools)
+        </script>
+        <table class="layui-hide" id="VersionTable" lay-filter="VersionTableFilter"></table>
+    </div>
+    <div id="VersionForm" style="display:none" class="layui-form" lay-filter="VersionForm">
+        <div style="margin-top:30px">
+            <form class="layui-form layuimini-form" id="VersionInfo">
+                <div class="layui-form-item">
+         
+                        <label class="layui-form-label required">版本号:</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="Version" lay-verify="required" placeholder="请输入版本号" class="layui-input" id="Version">
+                        </div>
+              
+                </div>
+                <div class="layui-form-item">
+           
+                        <label class="layui-form-label">版本说明:</label>
+                    <div class="layui-input-block">
+                            <textarea name="Description" id="Description" placeholder="版本说明" class="layui-textarea"></textarea>
+                  
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-input-block">
+   @*                  <label class="layui-form-label">上传附件:</label> *@
+                        <div id="upload-container">
+                            <span>点击或将文件拖拽至此上传</span>
+                        </div>
+                        <button id="picker" style="display: none;">点击上传文件</button>
+
+                        <div class="file-info" id="fileInfo" style="display: none;">
+                            <div><strong>文件名:</strong> <span id="fileName"></span></div>
+                            <div><strong>文件大小:</strong> <span id="fileSize"></span></div>
+                        </div>
+
+                        <div class="progress-container" id="progressContainer">
+                            <div class="layui-progress" lay-filter="uploadProgress" lay-showPercent="true" style="margin-bottom: 10px;">
+                                <div class="layui-progress-bar" lay-percent="0%" id="progressBar"></div>
+                            </div>
+                            <div id="progressText">准备上传...</div>
+                            <div id="speedInfo" style="margin-top: 5px; color: #666;"></div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <button type="button" class="layui-btn layui-btn-normal" id="uploadBtn" style="display: none;">
+                                <i class="layui-icon layui-icon-upload"></i> 开始上传
+                            </button>
+                            <button type="button" class="layui-btn layui-btn-danger" id="cancelBtn" style="display: none;">
+                                <i class="layui-icon layui-icon-close"></i> 取消上传
+                            </button>
+                        </div>
+
+                        <!-- WebUploader 文件列表 -->
+                        <div id="uploaderList" style="margin-top: 20px;"></div>
+
+                        <div id="result" style="margin-top: 20px;"></div>
+                    </div>
+                </div>
+                <div class="layui-form-item " style="text-align:center;margin-top:20px">
+                    <button class="layui-btn layui-btn-radius" lay-submit id="submit" lay-filter="saveBtn">确认保存</button>
+                    <button class="layui-btn layui-btn-radius" id="closeBtn">关闭</button>
+                </div>
+
+            </form>
+        </div>
+
+    </div> 
+    <script src="~/js/webuploader/webuploader.js"></script>
+    <link rel="stylesheet" href="~/js/webuploader/webuploader.css" />
+    <script src="~/PageJS/VersionNo/Index.js" asp-append-version="true"></script>
+
+</div>

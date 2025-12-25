@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Operator\OperatorProvider.cs" />
+    <Compile Remove="Operator\OperUserModel.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac" Version="7.0.1" />
+    <PackageReference Include="Autofac.Extras.DynamicProxy" Version="7.1.0" />
+    <PackageReference Include="FreeRedis" Version="1.5.5" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.1" />
+    <PackageReference Include="mongocsharpdriver" Version="2.20.0" />
+    <PackageReference Include="MongoDB.Bson" Version="2.20.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Rougamo.Fody" Version="1.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GLT.Retirement.Common\Test.Retirement.Common.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Common\Test.Retirement.Common.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\GLT.Retirement.Model\Test.Retirement.Model.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Operator\" />
+    <Folder Include="SyncTask\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,132 @@
+﻿.layui-table-tool > .layui-table-tool-temp {
+    padding-right: 0px;
+}
+
+
+.member-info {
+    width: 100%;
+    border: 1px solid #1aa094;
+    font-size: 14px;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.info-row {
+    display: flex;
+    border-bottom: 1px solid #1aa094;
+}
+
+    .info-row:last-child {
+        border-bottom: none;
+    }
+
+.info-cell {
+    padding: 12px;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-right: 1px solid #eee;
+}
+
+    .info-cell:last-child {
+        border-right: none;
+    }
+
+.cell-label {
+    color: #666;
+}
+
+.cell-value {
+    color: #333;
+}
+
+    .cell-value.blue {
+        color: #4a90e2;
+    }
+
+.arrow {
+    color: #ccc;
+    margin-left: 4px;
+}
+
+.pet-container {
+    font-family: Arial, sans-serif;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.pet-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.add-pet {
+    color: blue;
+    text-decoration: none;
+}
+
+.pet-button {
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.pet-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.pet-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.pet-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.pet-details {
+    flex-grow: 1;
+}
+
+.edit-link {
+    color: blue;
+    text-decoration: none;
+}
+
+.pet-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+
+    .pet-actions button {
+        background-color: #f0f0f0;
+        border: 1px solid #ddd;
+        padding: 5px;
+        cursor: pointer;
+    }
+
+.pet-records {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+    .pet-records a {
+        color: blue;
+        text-decoration: none;
+        margin: 5px 0;
+    }

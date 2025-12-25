@@ -1,0 +1,29 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <input type="hidden" id="menu" name="menu" value="@ViewBag.menu" />
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <div style="margin: 10px 10px 10px 10px">
+                <form class="layui-form layui-form-pane" action="">
+                    <div class="layui-form-item">
+                        <div class="layui-inline">
+                            <label class="layui-form-label">按钮名称</label>
+                            <div class="layui-input-inline">
+                                <input type="text" name="ButtonNameChaXun" autocomplete="off" class="layui-input">
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                            <button class="layui-btn site-demo-active" lay-submit id="submit" lay-filter="saveBtn">分配</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </fieldset>
+        <table class="layui-hide" id="ButtonTable" lay-filter="ButtonTableFilter"></table>
+    </div>
+</div>
+<script src="~/PageJS/SysManage/AllotMenuBtn.js" asp-append-version="true"></script>

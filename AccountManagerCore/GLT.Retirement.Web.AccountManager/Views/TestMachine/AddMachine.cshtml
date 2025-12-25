@@ -1,0 +1,47 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<body>
+    <div class="layuimini-container" style="height:561px !important;">
+        <div class="layuimini-main">
+            <div class="layui-form layuimini-form" lay-filter="adminform">
+                <div class="layui-form-item" style="text-align:center">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">机器名称</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="Name" lay-verify="required" placeholder="请输入机器名称" class="layui-input" id="Name">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item" style="text-align:center">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">版本命令</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="BaseAct" lay-verify="required" placeholder="请输入获取版本命令" class="layui-input" id="BaseAct">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item" style="text-align:center">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">波特率:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="MachinePort" lay-verify="required" placeholder="请输入波特率" class="layui-input" id="MachinePort">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item" style="text-align:center">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">版本号:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="MachineBatch" lay-verify="required" placeholder="请输入版本号" class="layui-input" id="MachineBatch">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item " style="text-align:center">
+                    <button class="layui-btn layui-btn-blue layui-btn-radius" lay-submit id="submit" lay-filter="saveBtn">确认保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="~/PageJS/Machine/AddMachine.js" asp-append-version="true"></script>

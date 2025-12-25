@@ -1,0 +1,91 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<style>
+    .layui-input-block {
+        margin-right: 5%;
+    }
+</style>
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <div style="margin: 10px 10px 10px 10px">
+                <form class="layui-form layui-form-pane" action="">
+                    <div class="layui-form-item">
+                        <div class="layui-inline">
+                            <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 刷新</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </fieldset>
+        <script type="text/html" id="toolbar">
+            <button id="add" name="add"   class="layui-btn layui-btn-sm" lay-event="add">添加</button>
+
+        </script>
+        <script type="text/html" id="tool">
+            <div class="layui-btn-container">
+                {{# if(d.MenuState != 2 && !d.isParent){ }}@* 如果不是子页面也不是父节点显示按钮否则隐藏按钮 *@
+                    <button id="edit" name="edit" class="layui-btn layui-btn-sm layui-btn-warm" lay-event="edit">修改</button>
+                    <button id="Del" name="Del" class="layui-btn layui-btn-sm layui-btn-danger" lay-event="del">删除</button>
+                    <button id="Btn" name="Btn" class="layui-btn layui-btn-sm layui-btn-danger" lay-event="Btn">分配按钮</button>
+                {{# } else { }}
+                    <button id="edit" name="edit" class="layui-btn layui-btn-sm layui-btn-warm" lay-event="edit">修改</button>
+                {{# } }}
+            </div>
+        </script>
+        <table class="layui-hide" id="MenuTable" lay-filter="MenuTableFilter"></table>
+    </div>
+
+    <div id="MenuForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <form class="layui-form layuimini-form" lay-filter="MenuInfo" id="MenuInfo">
+
+                <div class="layui-form-item">
+                        <label class="layui-form-label required">菜单名称:</label>
+                        <div class="layui-input-block">
+                        <input maxlength="25" type="text" name="MenuName" lay-verify="required" placeholder="请输入菜单名称" class="layui-input" id="MenuName">
+                        </div>
+                </div>
+                <div class="layui-form-item">
+                        <label class="layui-form-label">菜单路径:</label>
+                        <div class="layui-input-block">
+                        <input maxlength="50" type="text" name="MenuLink" placeholder="请输入菜单路径" class="layui-input" id="MenuLink">
+                        </div>
+                </div>
+                <div class="layui-form-item">
+                        <label class="layui-form-label">上级菜单:</label>
+                        <div class="layui-input-block">
+                            <div id="MenuList" class="xm-select" style="width: 180px;"></div>
+                        </div>
+                </div>
+                <div class="layui-form-item">
+                        <label class="layui-form-label">菜单状态:</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="MenuState" value="1" title="启用" checked="">
+                            <input type="radio" name="MenuState" value="0" title="禁用">
+                            <input type="radio" name="MenuState" value="2" title="Iframe子页面">
+                        </div>
+                </div>
+                <div class="layui-form-item">
+                        <label class="layui-form-label">菜单排序:</label>
+                        <div class="layui-input-block">
+                        <input maxlength="10" type="text" name="MenuSort" class="layui-input" id="MenuSort" oninput="checkNumber(this)">
+                        </div>
+                </div>
+                <div class="layui-form-item">
+                        <label class="layui-form-label">菜单备注:</label>
+                        <div class="layui-input-block">
+                        <input maxlength="50" type="text" name="MenuRemark" class="layui-input" id="MenuRemark">
+                        </div>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</div>
+@* <div id="modalwindowicon" style="display:none;overflow-y:auto;" class="easyui-window" data-options="width:800,height:530,closed:true,minimizable:false,shadow:false">
+    @Html.Partial("~/Views/Shared/_iconlist.cshtml")
+</div> *@
+<script src="~/PageJS/SysManage/SysMenu.js" asp-append-version="true"> </script>

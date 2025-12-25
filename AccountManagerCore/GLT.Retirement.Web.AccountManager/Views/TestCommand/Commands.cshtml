@@ -1,0 +1,93 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<body>
+    <div class="layuimini-container">
+        <div class="layuimini-main">
+            <div class="layui-form layuimini-form" lay-filter="adminform">
+                <input type="hidden" id="DataID" name="DataID" value="@ViewBag.DataID" />
+                <fieldset class="table-search-fieldset">
+                    <legend>系列信息</legend>
+                    <div class="layui-form-item">
+                        <div class="layui-inline">
+                            <label class="layui-form-label required">指令名称:</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="Name" lay-verify="required" id="Name" class="layui-input">
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <label class="layui-form-label">指令类型:</label>
+                            <div class="layui-input-block">
+                                <select id="CommandType" lay-verify="required" lay-filter="CommandType"
+                                        name="CommandType">
+                                    <option data-idx="1" value="1" selected>提示型</option>
+                                    <option data-idx="2" value="2">指令型</option>
+                                    <option data-idx="3" value="3">网络型</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <label class="layui-form-label">指令内容:</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="ActName" id="ActName" lay-verify="required" autocomplete="off" class="layui-input">
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <label class="layui-form-label required">指令排序:</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="Sort" id="Sort" lay-verify="required" autocomplete="off" class="layui-input">
+                            </div>
+                        </div>        
+                        <div class="layui-inline">
+                                <label class="layui-form-label">范围:</label>
+                                <div class="layui-input-inline">
+                                <input type="radio" style="width:100px" id="PromptMsg" name="PromptMsg" value="1" title="是">
+                                <input type="radio" name="PromptMsg" id="PromptMsg" value="0" title="否" checked="">
+                                </div>
+                         </div>
+                       
+                        <div id="mingling" style="display:none">
+                        <div  class="layui-inline">
+                            <label class="layui-form-label">校验位:</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="CheckBit" id="CheckBit"  autocomplete="off" class="layui-input">
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <label class="layui-form-label">校验值:</label>
+                            <div class="layui-input-block">
+                                <input type="text" name="CheckValue" id="CheckValue"  autocomplete="off" class="layui-input">
+                            </div>
+                        </div>
+                        <div class="layui-inline">
+                            <label class="layui-form-label">高低位:</label>
+                            <div class="layui-input-block">
+                                <select id="HorL"  lay-filter="HorL"
+                                        name="HorL">
+                                    <option data-idx="" value="" selected>请选择</option>
+                                    <option data-idx="1" value="1">高位在前</option>
+                                    <option data-idx="2" value="2">低位在前</option>
+                                </select>
+                            </div>
+                        </div>
+                        </div>
+                        <div id="shangchuan" class="layui-inline">
+                            <label class="layui-form-label">上传附件:</label>
+                            <div class="layui-input-block">
+                                <button type="button" class="layui-btn" id="file_btn_pinggu">
+                                    <i class="layui-icon">&#xe67c;</i>上传图片
+                                </button>
+                                <div class="layui-upload-list" id="file_list_pinggu"> </div>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+                <div class="layui-form-item " style="text-align:center;margin-top:20px">
+                    <button class="layui-btn layui-btn-radius" lay-submit id="submit" lay-filter="saveBtn">确认保存</button>
+                    <button class="layui-btn layui-btn-radius" lay-submit id="closeBtn" lay-filter="closeBtn">关闭</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="~/PageJS/Commands/Command.js" asp-append-version="true"></script>

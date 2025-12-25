@@ -1,0 +1,130 @@
+﻿﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">单据编码</label>
+                        <div class="layui-input-inline">
+                            <input type="text" id="BillNo" name="BillNo" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">测试SN码</label>
+                        <div class="layui-input-inline">
+                            <input type="text" id="PlanSNCode" name="PlanSNCode" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">测试人</label>
+                        <div class="layui-input-inline">
+                            <input type="text" id="UserName" style="width:186px" readonly name="UserName" lay-affix="search" lay-filter="searchUser" placeholder="点击选择测试人…" class="layui-input">
+                            <input type="hidden" id="UserID" name="UserID" value="0" />
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">日期选择:</label>
+                        <div class="layui-inline" id="DateSea">
+                            <div class="layui-input-inline">
+                                <input type="text" autocomplete="off" id="StartTime" class="layui-input" placeholder="开始日期">
+                            </div>
+                            <div class="layui-form-mid">-</div>
+                            <div class="layui-input-inline">
+                                <input type="text" autocomplete="off" id="EndTime" class="layui-input" placeholder="结束日期">
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="layui-inline">
+                        <button class="layui-btn layui-btn-radius" lay-submit lay-filter="reset" id="reset" authorize="true" lay-event="reset">
+                            <i class="layui-icon layui-icon-refresh"></i> 重置
+                        </button>
+                        <button type="submit" class="layui-btn layui-btn-radius" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbar)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.tools)
+        </script>
+        <table class="layui-hide" id="LogTable" lay-filter="LogTableFilter"></table>
+    </div>
+    <div id="LogForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <fieldset class="table-search-fieldset">
+                <legend>串口信息</legend>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">串口号:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="LogTime" readonly class="layui-input" id="LogTime">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">波特率:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="LogCreateName" readonly class="layui-input" id="LogCreateName">
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+
+
+
+
+
+
+
+
+            <div class="layui-form-item">
+                <div class="layui-inline">
+                    <label class="layui-form-label">日志时间:</label>
+                    <div class="layui-input-inline">
+                        <input type="text" name="LogTime" readonly class="layui-input" id="LogTime">
+                    </div>
+                </div>
+                <div class="layui-inline">
+                    <label class="layui-form-label">操作人:</label>
+                    <div class="layui-input-inline">
+                        <input type="text" name="LogCreateName" readonly class="layui-input" id="LogCreateName">
+                    </div>
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <div class="layui-inline">
+                    <label class="layui-form-label">发生路径:</label>
+                    <div class="layui-input-inline">
+                        <input type="text" name="LogURL" readonly class="layui-input" id="LogURL">
+                    </div>
+                </div>
+                <div class="layui-inline">
+                    <label class="layui-form-label">发生方法:</label>
+                    <div class="layui-input-inline">
+                        <input type="text" name="LogMethod" readonly class="layui-input" id="LogMethod">
+                    </div>
+                </div>
+            </div>
+            <div class="layui-form-item layui-form-text">
+                <label class="layui-form-label">日志内容:</label>
+                <div class="layui-input-block">
+                    <textarea placeholder="" style="width:90%" class="layui-textarea" id="LogContent" readonly></textarea>
+                </div>
+            </div>
+            <div class="layui-form-item " style="text-align:center">
+               
+                    <button class="layui-btn" lay-submit="" lay-filter="LogClose">关闭</button>
+               
+            </div>
+
+        </div>
+    </div>
+    <script src="~/PageJS/Logger/Logger.js" asp-append-version="true"></script>
+    </div>

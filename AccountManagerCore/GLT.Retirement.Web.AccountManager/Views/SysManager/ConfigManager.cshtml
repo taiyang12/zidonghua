@@ -1,0 +1,51 @@
+﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <div style="margin: 10px 10px 10px 10px">
+                <form class="layui-form layui-form-pane" action="">
+                    <div class="layui-form-item">
+                        <div class="layui-inline">
+                            <label class="layui-form-label">参数名称:</label>
+                            <div class="layui-input-inline">
+                                <input type="text" name="SerchName" id="SerchName" autocomplete="off" class="layui-input">
+                            </div>
+                        </div>
+
+                        <div class="layui-inline">
+                            <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </fieldset>
+
+        <script type="text/html" id="toolbar">
+            <div class="layui-btn-container">
+                    <button id="edit" name="edit" class="layui-btn layui-btn-sm layui-btn-warm" lay-event="edit"><i class="fa fa-pencil-square-o fa-fw"></i>修改</button>
+                    <button id="Del" name="Del" class="layui-btn layui-btn-sm layui-btn-danger" lay-event="del"><i class="fa fa-trash-o fa-fw"></i>删除</button>
+            </div>
+        </script>
+        <table class="layui-hide" id="SysConfigTable" lay-filter="SysConfigTableFilter"></table>
+    </div>
+    <div id="UserForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <div class="layui-form-item">
+                <label class="layui-form-label">参数值</label>
+                <div class="layui-input-block">
+                    <input type="text" name="Name" lay-verify="required" placeholder="请输入..." class="layui-input" id="Name">
+                </div>
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <div class="layui-input-block">
+                <button class="layui-btn" lay-submit="" lay-filter="ConfiigSub">提交</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="~/PageJS/SysManage/SysConfig.js" asp-append-version="true"></script>

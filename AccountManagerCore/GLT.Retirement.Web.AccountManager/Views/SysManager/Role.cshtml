@@ -1,0 +1,116 @@
+﻿﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">角色名称:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="RoleName" autocomplete="off" class="layui-input">
+                        </div>
+                        <label class="layui-form-label">角色状态:</label>
+                        <div class="layui-input-inline">
+                            <select id="RoleState" lay-verify="" lay-filter="selctOnchange"
+                                    name="RoleState">
+                                <option data-idx="" value="">请选择</option>
+                                <option data-idx="1" value="1">启用</option>
+                                <option data-idx="2" value="0">禁用</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+        <script type="text/html" id="toolbar">
+            <div class="layui-btn-container">
+                <button class="layui-btn layui-btn-primary layui-btn-sm data-add-btn" lay-event="add"> 添加 </button>
+            </div>
+        </script>
+        <script type="text/html" id="tool">
+            <div class="layui-btn-container">
+                <button class="layui-btn layui-btn-sm layui-btn-warm layui-btn-radius" lay-event="edit"> 修改 </button>
+                @* <button class="layui-btn layui-btn-sm layui-btn-danger layui-btn-radius" lay-event="Del"> 删除 </button> *@
+                <button class="layui-btn layui-btn-sm layui-btn-normal layui-btn-radius" lay-event="Look"> 查看 </button>
+                <button class="layui-btn layui-btn-sm layui-btn-warm layui-btn-radius" lay-event="Auth"> 角色权限 </button>
+                <button class="layui-btn layui-btn-normal layui-btn-sm layui-btn-radius" lay-event="AuthUser"> 分配用户 </button>
+            </div>
+        </script>
+        <table class="layui-hide" id="RoleTable" lay-filter="RoleTableFilter"></table>
+    </div>
+    <div id="RoleForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <form class="layui-form layuimini-form" id="RoleInfo">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">角色名称:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="RoleName" lay-verify="required" placeholder="请输入角色名称" class="layui-input" id="RoleName">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">角色编码:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="RoleCode" placeholder="请输入角色编码" class="layui-input" id="RoleCode">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">角色状态:</label>
+                        <div class="layui-input-inline">
+                            <input type="radio" style="width:100px" name="RoleState" value="1" title="启用" checked="">
+                            <input type="radio" name="RoleState" value="0" title="禁用">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">手工测试:</label>
+                        <div class="layui-input-inline">
+                            <input type="radio" style="width:100px" name="RoleScope" value="1" title="同意" checked="">
+                            <input type="radio" name="RoleScope" value="0" title="拒绝">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">角色说明:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="RoleRemark" placeholder="请输入..." class="layui-input" id="RoleRemark">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item " style="text-align:left">
+                    <div class="layui-input-block">
+                        <button class="layui-btn" lay-submit="" lay-filter="ItemSub">立即提交</button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+    <div id="ItemForm" style="display:none" class="layui-form" lay-filter="ItemForm">
+        <ul id="DictTree" class="dtree" data-id="0"></ul>
+        <div class="layui-form-item " style="text-align:center">
+        </div>
+    </div>
+    <div id="MachineForm" style="display:none" class="layui-form" lay-filter="ItemForm">
+        <ul id="MachineTree" class="dtree" data-id="0"></ul>
+        <div class="layui-form-item " style="text-align:center">
+        </div>
+    </div>
+    <div id="UserForm" style="display:none" class="layui-form" lay-filter="UserForm">
+        <table class="layui-hide" id="RoleUserTable" lay-filter="RoleUserTableFilter"></table>
+    </div>
+</div>
+<script src="/PageJS/SysManage/Role.js" asp-append-version="true"></script>

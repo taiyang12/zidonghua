@@ -1,0 +1,77 @@
+﻿﻿@{
+Layout = "~/Views/Shared/_Index.cshtml";
+}
+<style>
+
+    .layui-input-block {
+        margin-right: 5%;
+    }
+</style>
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">按钮名称</label>
+                        <div class="layui-input-inline">
+                            <input maxlength="25" type="text" name="ButtonNameChaXun" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbar)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.tools)
+        </script>
+        <table class="layui-hide" id="OtherCmdTable" lay-filter="OtherCmdTableFilter"></table>
+    </div>
+    <div id="RoleForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <form class="layui-form layuimini-form" id="RoleInfo">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">指令名称:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="Name" lay-verify="required" placeholder="" class="layui-input" id="Name">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">指令内容:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="ActName" lay-verify="required" placeholder="" class="layui-input" id="ActName">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">返回内容:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="CheckValue"  placeholder="" class="layui-input" id="CheckValue">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">校验位:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="CheckBit" id="CheckBit" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <label class="layui-form-label">校验值:</label>
+                        <div class="layui-input-block">
+                            <input type="text" name="CheckValue" id="CheckValue" lay-verify="required" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+
+
+</div>
+<script src="/PageJS/OtherCommand/Index.js" asp-append-version="true"></script>

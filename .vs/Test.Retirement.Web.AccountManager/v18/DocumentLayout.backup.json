@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\JuCun\\Tes\\testpro\\AccountManger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testcommandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testcommandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.services\\accountmanager\\sysmanager\\commandservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|solutionrelative:accountmanagercore\\glt.retirement.services\\accountmanager\\sysmanager\\commandservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\testpro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|solutionrelative:testpro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\testpro\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|solutionrelative:testpro\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.extensions\\cache\\icache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|solutionrelative:accountmanagercore\\glt.retirement.extensions\\cache\\icache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.extensions\\cache\\cachesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|solutionrelative:accountmanagercore\\glt.retirement.extensions\\cache\\cachesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\testpro\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|solutionrelative:testpro\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\testpro\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|solutionrelative:testpro\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\commandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\commandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testmachinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testmachinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.extensions\\cache\\memorycache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFBCDC3B-F6AC-42B0-AEA2-F8EF0707A933}|AccountManagerCore\\GLT.Retirement.Extensions\\Test.Retirement.Extensions.csproj|solutionrelative:accountmanagercore\\glt.retirement.extensions\\cache\\memorycache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.services\\accountmanager\\auth\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|solutionrelative:accountmanagercore\\glt.retirement.services\\accountmanager\\auth\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{043EA27D-6A49-4B93-8025-188F50C9CA5F}|AccountManagerCore\\GLT.Retirement.IServices\\Test.Retirement.IServices.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.iservices\\accountmanager\\auth\\iauthservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{043EA27D-6A49-4B93-8025-188F50C9CA5F}|AccountManagerCore\\GLT.Retirement.IServices\\Test.Retirement.IServices.csproj|solutionrelative:accountmanagercore\\glt.retirement.iservices\\accountmanager\\auth\\iauthservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\testpro\\frmaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02C8E45-C1B9-4234-A83F-D2815C8F70D4}|TestPro\\TestPro.csproj|solutionrelative:testpro\\frmaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testplanapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\testplanapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D16F2AFA-69D7-46E6-B675-D5AC6120AA75}|AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Test.Retirement.Web.AccountManager.csproj|solutionrelative:accountmanagercore\\glt.retirement.web.accountmanager\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|d:\\jucun\\tes\\testpro\\accountmanger\\accountmanagercore\\glt.retirement.services\\accountmanager\\sysmanager\\sysmanagerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B683DD2-64CF-4F3A-9A2A-F111C6A2E234}|AccountManagerCore\\GLT.Retirement.Services\\Test.Retirement.Services.csproj|solutionrelative:accountmanagercore\\glt.retirement.services\\accountmanager\\sysmanager\\sysmanagerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\App.config",
+              "RelativeDocumentMoniker": "TestPro\\App.config",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\App.config*",
+              "RelativeToolTip": "TestPro\\App.config*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-25T02:10:50.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CacheSetup.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\CacheSetup.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\CacheSetup.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\CacheSetup.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\CacheSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvx0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:09:45.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICache.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\ICache.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\ICache.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\ICache.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\ICache.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:09:43.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Program.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Program.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Program.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:09:10.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Program.cs",
+              "RelativeDocumentMoniker": "TestPro\\Program.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Program.cs",
+              "RelativeToolTip": "TestPro\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwFsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:09:06.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Login.cs",
+              "RelativeDocumentMoniker": "TestPro\\Login.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Login.cs",
+              "RelativeToolTip": "TestPro\\Login.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:07:49.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Login.cs",
+              "RelativeDocumentMoniker": "TestPro\\Login.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\Login.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "TestPro\\Login.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T02:07:45.019Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommandController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\CommandController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\CommandController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\CommandController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\CommandController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:50:36.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MemoryCache.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\MemoryCache.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\MemoryCache.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\MemoryCache.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Extensions\\Cache\\MemoryCache.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAIAxwPQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:46:29.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommandServices.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\CommandServices.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\CommandServices.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\CommandServices.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\CommandServices.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwHUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:34:09.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestCommandController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestCommandController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestCommandController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestCommandController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestCommandController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAawB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:33:36.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthServices.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\Auth\\AuthServices.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\Auth\\AuthServices.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\Auth\\AuthServices.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\Auth\\AuthServices.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAwwB8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:31:48.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthServices.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.IServices\\AccountManager\\Auth\\IAuthServices.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.IServices\\AccountManager\\Auth\\IAuthServices.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.IServices\\AccountManager\\Auth\\IAuthServices.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.IServices\\AccountManager\\Auth\\IAuthServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:30:58.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TestPlanController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAgwKQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:26:43.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmAction.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\FrmAction.cs",
+              "RelativeDocumentMoniker": "TestPro\\FrmAction.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\TestPro\\FrmAction.cs",
+              "RelativeToolTip": "TestPro\\FrmAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:26:38.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TestPlanAPIController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanAPIController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanAPIController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanAPIController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestPlanAPIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:26:25.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestMachineController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestMachineController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestMachineController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestMachineController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\TestMachineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:26:09.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SysManagerServices.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\SysManagerServices.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\SysManagerServices.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\SysManagerServices.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Services\\AccountManager\\SysManager\\SysManagerServices.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAAwKAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:24:26.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:23:03.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAjwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:21:11.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\appsettings.json",
+              "RelativeDocumentMoniker": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\appsettings.json",
+              "ToolTip": "D:\\JuCun\\Tes\\testpro\\AccountManger\\AccountManagerCore\\GLT.Retirement.Web.AccountManager\\appsettings.json",
+              "RelativeToolTip": "AccountManagerCore\\GLT.Retirement.Web.AccountManager\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T01:19:21.317Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

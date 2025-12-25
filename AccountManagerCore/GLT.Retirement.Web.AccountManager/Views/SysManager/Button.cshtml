@@ -1,0 +1,131 @@
+﻿﻿@{
+    Layout = "~/Views/Shared/_Index.cshtml";
+}
+<style>
+
+    .layui-input-block {
+        margin-right: 5%;
+    }
+</style>
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">按钮名称</label>
+                        <div class="layui-input-inline">
+                            <input maxlength="25" type="text" name="ButtonNameChaXun" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbarsBtn)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.toolsBtn)
+        </script>
+        <table class="layui-hide" id="ButtonTable" lay-filter="ButtonTableFilter"></table>
+    </div>
+    <div id="ButtonForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <div class="layui-form-item">
+                <label class="layui-form-label required">按钮编号:</label>
+                <div class="layui-input-block">
+                    <input maxlength="25" type="text" name="ButtonCode" lay-verify="required" placeholder="请输入编码" class="layui-input" id="ButtonCode">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label required">按钮名称:</label>
+                <div class="layui-input-block">
+                    <input maxlength="25" type="text" name="ButtonName" placeholder="请输入名称" class="layui-input" id="ButtonName">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label required">按钮事件:</label>
+                <div class="layui-input-block">
+                    <input maxlength="50" type="text" name="ButtonEvent" lay-verify="required" placeholder="请输入事件" class="layui-input" id="ButtonEvent">
+                </div>
+            </div>
+            @* <div class="layui-form-item">
+                <div class="layui-inline">
+                    <label class="layui-form-label required">按钮图标:</label>
+                    <div class="layui-input-block">
+                        <input value="fa fa-hand-pointer-o" name="Iconic" id="Iconic" type="hidden" />
+                        <div style="margin-left:10px"></div>
+                        <div id="icon" title="点我选取图标" style="cursor: pointer; font-size: 24px;margin-top: 7px;" class="fa fa-hand-pointer-o"></div>
+                    </div>
+                </div>
+            </div> *@
+            <div class="layui-form-item">
+                <div class="layui-inline">
+                    <label class="layui-form-label required">按钮类型:</label>
+                    <div class="layui-input-block">
+                        <select id="ButtonType" lay-verify="" lay-filter="selctOnchange"
+                                name="ButtonType">
+                            @*<option data-idx="" value="">请选择</option>*@
+                            <option data-idx="1" value="1" selected>工具栏按钮</option>
+                            <option data-idx="2" value="2">列表按钮</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="layui-form-item">
+                <label class="layui-form-label">按钮备注:</label>
+                <div class="layui-input-block">
+                    <input maxlength="50" type="text" name="ButtonNotes" placeholder="请输入备注" class="layui-input" id="ButtonNotes">
+                </div>
+            </div>
+            <div class="layui-form-item">
+                <label class="layui-form-label">按钮状态:</label>
+                <div class="layui-input-block">
+                    <input type="checkbox" name="ButtonStateSwitch" lay-skin="switch" lay-text="启用|禁用" checked="">
+                    <input type="hidden" name="ButtonState" id="ButtonState" value="1">
+                </div>
+            </div>
+
+            <script>
+                layui.use(['form', 'jquery'], function () {
+                    var form = layui.form;
+                    var $ = layui.jquery;
+                    form.render();
+
+                    form.on('switch(ButtonStateSwitch)', function (data) {
+                        $('#ButtonState').val(data.elem.checked ? '1' : '0');
+                    });
+                });
+            </script>
+
+        </div>
+        @*<div class="layui-form-item">
+            <div class="layui-input-block">
+                <style>
+                    .form-footer {
+                        position: fixed;
+                        bottom: 20%;
+                        left: 0;
+                        width: 100%;
+                        padding: 10px;
+                        text-align: center;
+                        box-sizing: border-box;
+                    }
+                </style>
+                <div class="form-footer">
+                    <Button class="layui-btn" lay-submit="" lay-filter="ItemSub">立即提交</Button>
+                </div>
+            </div>
+        </div>*@
+    </div>
+</div>
+<div id="modalwindowicon" style="display:none;overflow-y:auto;" class="easyui-window" data-options="width:800,height:530,closed:true,minimizable:false,shadow:false">
+    @Html.Partial("~/Views/Shared/_iconlist.cshtml")
+</div>
+<script src="/PageJS/SysManage/Buttons.js" asp-append-version="true"></script>

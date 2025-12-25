@@ -1,0 +1,77 @@
+﻿﻿@{
+Layout = "~/Views/Shared/_Index.cshtml";
+}
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <fieldset class="table-search-fieldset">
+            <legend>搜索信息</legend>
+            <form class="layui-form layui-form-pane" action="">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划名称:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="PlanName" id="PlanName" autocomplete="off" class="layui-input">
+                        </div>
+                    </div>
+                    <div class="layui-inline">
+                        <button type="submit" class="layui-btn layui-btn-primary" lay-submit lay-filter="data-search-btn"><i class="layui-icon"></i> 搜 索</button>
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+        <script type="text/html" id="toolbar">
+            @Html.Raw(ViewBag.toolbar)
+        </script>
+        <script type="text/html" id="tool">
+            @Html.Raw(ViewBag.tools)
+        </script>
+        <table class="layui-hide" id="PlanTable" lay-filter="PlanTableFilter"></table>
+    </div>
+    <div id="RuleForm" style="display:none" class="layui-form" lay-filter="Item">
+        <div style="margin-top:30px">
+            <form class="layui-form layuimini-form" id="RuleInfo">
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label required">计划名称:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="Name" lay-verify="required" placeholder="请输入计划名称" class="layui-input" id="Name">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划编码:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="Code" placeholder="请输入计划编码" class="layui-input" id="Code">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划状态:</label>
+                        <div class="layui-input-inline">
+                            <input type="radio" style="width:100px" name="State" value="1" title="启用" checked="">
+                            <input type="radio" name="State" value="0" title="禁用">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item">
+                    <div class="layui-inline">
+                        <label class="layui-form-label">计划说明:</label>
+                        <div class="layui-input-inline">
+                            <input type="text" name="Remark" placeholder="请输入..." class="layui-input" id="RoleRemark">
+                        </div>
+                    </div>
+                </div>
+                <div class="layui-form-item " style="text-align:left">
+                    <div class="layui-input-block">
+                        <button id="submit" class="layui-btn" lay-submit="" lay-filter="ItemSub">立即提交</button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+</div>
+<script src="/PageJS/TestPlan/Index.js" asp-append-version="true"></script>

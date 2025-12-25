@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ICSharpCode.SharpZipLib.dll" Version="0.85.4.369" />
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.Extensions\Test.Retirement.Extensions.csproj" />
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.IRepository\Test.Retirement.IRepository.csproj" />
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.IServices\Test.Retirement.IServices.csproj" />
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.Model\Test.Retirement.Model.csproj" />
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.Repository\Test.Retirement.Repository.csproj" />
+    <ProjectReference Include="..\AccountManagerCore\GLT.Retirement.Services\Test.Retirement.Services.csproj" />
+  </ItemGroup>
+
+</Project>
